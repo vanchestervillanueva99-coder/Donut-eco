@@ -22,7 +22,7 @@ jobs:
 
       - name: Build plugin
         run: |
-          cd source
+          cd source/DonutEco
           mvn -B package
 
       - uses: actions/upload-artifact@v4
